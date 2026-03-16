@@ -6,7 +6,7 @@
 ![Express](https://img.shields.io/badge/Express-5.x-blue.svg)
 ![MongoDB](https://img.shields.io/badge/MongoDB-9.x-brightgreen.svg)
 ![JWT](https://img.shields.io/badge/JWT-Auth-orange.svg)
-![License](https://img.shields.io/badge/license-ISC-yellow)
+![License](https://img.shields.io/badge/license-MIT-yellow)
 
 **A beginner-friendly backend API for a music streaming platform like Spotify**
 
@@ -478,7 +478,7 @@ Contributions are welcome! Here's how you can help:
 
 ## 📄 License
 
-This project is licensed under the ISC License.
+This project is licensed under the MIT License.
 
 ---
 
